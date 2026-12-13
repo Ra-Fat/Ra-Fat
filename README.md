@@ -6,7 +6,6 @@
 
 <p align="center">
   <a href="https://arafat-man.vercel.app/"><img src="https://img.shields.io/badge/Board_the_portfolio-2a211b?style=for-the-badge&logo=vercel&logoColor=c9a26b&labelColor=1a1411" alt="Visit my portfolio" /></a>
-  <a href="https://arafat-man.vercel.app/projects/Man_Arafat-Document.pdf"><img src="https://img.shields.io/badge/View_my_CV-2a211b?style=for-the-badge&logo=readdotcv&logoColor=c9a26b&labelColor=1a1411" alt="View my CV" /></a>
 </p>
 
 <br/>
@@ -24,10 +23,10 @@
 Lately I've been drawn to **DevOps and infrastructure**: the part of the trip most people
 never see, which decides whether software actually holds up in production.
 
-- 🚆 &nbsp;Currently riding: **microservices, Docker and CI/CD**
-- 🛠️ &nbsp;Last stop: Backend intern at **iOne Cambodia** (FastAPI · PostgreSQL · Next.js)
-- 🏆 &nbsp;**First Runner-Up** in the Next-Gen Engagement Program with **KOMPLEX**
-- ☕ &nbsp;Powered by late-night coffee and the sound of a train on the tracks
+- Currently riding: **microservices, Docker and CI/CD**
+- Last stop: Backend intern at **iOne Cambodia** (FastAPI · PostgreSQL · Next.js)
+- **First Runner-Up** in the Next-Gen Engagement Program with **KOMPLEX**
+- Powered by late-night coffee and the sound of a train on the tracks
 
 <br/>
 
@@ -54,20 +53,8 @@ never see, which decides whether software actually holds up in production.
 
 <br/>
 
-<!-- ─────────────────────────── CAR 03 · EXPERIENCE ─────────────────────────── -->
-<img src="./assets/car-03-experience.svg" alt="Car 03 — Experience" width="100%" />
-
-| Stop | Role | Where | When |
-|:--:|:--|:--|:--|
-| 🚉 | **Backend Developer** (Intern) <br/><sub>Built the Recruitment microservice and wired it to the Auth, Core, Storage and Tenant services, plus its Next.js frontend in the company portal.</sub> | iOne Cambodia | Jul – Sep 2026 |
-| 🚉 | **Web Developer** (Intern) <br/><sub>Corporate site for Odoo solutions: Next.js and shadcn/ui on an atomic design system, Strapi CMS on MySQL in English and Khmer.</sub> | OneWorld Technology | Apr – Jun 2026 |
-| 🏆 | **First Runner-Up** <br/><sub>Team built KOMPLEX, a free, open-source STEM platform for Cambodian high-school students.</sub> | Next-Gen Engagement Program | Jun – Aug 2025 |
-| 🎓 | **Web Design Trainer** (Volunteer) <br/><sub>Peer mentor teaching HTML, CSS, JavaScript and UX/UI to second-year students.</sub> | Next-Gen Engagement Program | Jun – Aug 2025 |
-
-<br/>
-
-<!-- ─────────────────────────── CAR 04 · PROJECTS ─────────────────────────── -->
-<img src="./assets/car-04-projects.svg" alt="Car 04 — Projects" width="100%" />
+<!-- ─────────────────────────── CAR 03 · PROJECTS ─────────────────────────── -->
+<img src="./assets/car-03-projects.svg" alt="Car 03 — Projects" width="100%" />
 
 <table>
   <tr>
@@ -93,17 +80,6 @@ never see, which decides whether software actually holds up in production.
 </table>
 
 <br/>
-
-<!-- ─────────────────────────── CAR 05 · CONTACT ─────────────────────────── -->
-<img src="./assets/car-05-contact.svg" alt="Car 05 — Contact" width="100%" />
-
-<p align="center">
-  <a href="mailto:manrafat2006@gmail.com"><img src="https://img.shields.io/badge/Email-1a1411?style=for-the-badge&logo=gmail&logoColor=c9a26b" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/arafat-man/"><img src="https://img.shields.io/badge/LinkedIn-1a1411?style=for-the-badge&logo=linkedin&logoColor=c9a26b" alt="LinkedIn" /></a>
-  <a href="https://t.me/arafat_man"><img src="https://img.shields.io/badge/Telegram-1a1411?style=for-the-badge&logo=telegram&logoColor=c9a26b" alt="Telegram" /></a>
-  <a href="https://web.facebook.com/urj4zz/"><img src="https://img.shields.io/badge/Facebook-1a1411?style=for-the-badge&logo=facebook&logoColor=c9a26b" alt="Facebook" /></a>
-  <a href="https://www.instagram.com/urj4zz_/"><img src="https://img.shields.io/badge/Instagram-1a1411?style=for-the-badge&logo=instagram&logoColor=c9a26b" alt="Instagram" /></a>
-</p>
 
 <p align="center">
   <img src="./assets/footer.svg" alt="End of the line" width="100%" />
