@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="74" viewBox="0 0 900 74" role="img" aria-label="Car 02: Skills">
+  <defs><linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="#c9a26b" stop-opacity="0"/><stop offset=".15" stop-color="#c9a26b"/><stop offset=".85" stop-color="#c9a26b"/><stop offset="1" stop-color="#c9a26b" stop-opacity="0"/></linearGradient></defs>
+  <rect x="2" y="12" width="96" height="30" rx="15" fill="#2a211b" stroke="#c9a26b" stroke-width="1.5"/>
+  <text x="50" y="32" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#c9a26b" letter-spacing="2">CAR 02</text>
+  <text x="116" y="36" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#f3e6cf">Skills<tspan font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#a8957c" letter-spacing="2" dx="14">— STACK</tspan></text>
+  <text x="896" y="32" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#a8957c" letter-spacing="1.5">TODAY&#x27;S BREW</text>
+  <rect x="0" y="58" width="900" height="1.5" fill="url(#b)"/>
+  <g fill="#c9a26b"><circle cx="436.0" cy="58.75" r="2.4"/><circle cx="450.0" cy="58.75" r="3.4"/><circle cx="464.0" cy="58.75" r="2.4"/></g>
+</svg>
