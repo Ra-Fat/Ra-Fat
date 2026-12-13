@@ -17,7 +17,7 @@
   <img src="./assets/ticket.svg" alt="Boarding pass: Man Arafat, Phnom Penh → DevOps & Infra" width="100%" />
 </p>
 
-**Suosdey, everyone 👋** I'm Arafat, a fourth-year Computer Science student at the
+**Suosdey, everyone!** I'm Arafat, a fourth-year Computer Science student at the
 **Cambodia Academy of Digital Technology (CADT)**. I build web and mobile apps end to end.
 
 Lately I've been drawn to **DevOps and infrastructure**: the part of the trip most people
