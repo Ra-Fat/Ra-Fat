@@ -14,19 +14,8 @@
 <img src="./assets/car-01-about.svg" alt="Car 01 — About" width="100%" />
 
 <p align="center">
-  <img src="./assets/ticket.svg" alt="Boarding pass: Man Arafat, Phnom Penh → DevOps & Infra" width="100%" />
+  <img src="./assets/ticket.svg" alt="Man Arafat: fourth-year Computer Science student at Cambodia Academy of Digital Technology, full-stack developer interested in DevOps and infrastructure" width="100%" />
 </p>
-
-**Suosdey, everyone!** I'm Arafat, a fourth-year Computer Science student at the
-**Cambodia Academy of Digital Technology (CADT)**. I build web and mobile apps end to end.
-
-Lately I've been drawn to **DevOps and infrastructure**: the part of the trip most people
-never see, which decides whether software actually holds up in production.
-
-- Currently riding: **microservices, Docker and CI/CD**
-- Last stop: Backend intern at **iOne Cambodia** (FastAPI · PostgreSQL · Next.js)
-- **First Runner-Up** in the Next-Gen Engagement Program with **KOMPLEX**
-- Powered by late-night coffee and the sound of a train on the tracks
 
 <br/>
 
